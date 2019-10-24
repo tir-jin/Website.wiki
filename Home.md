@@ -1,11 +1,6 @@
-
 벤치마킹 개요
 -------------
-### Pinterest  
-Link: [Google][googlelink]
-[googlelink]: https://google.com "Go google"
-
- 
+### Pinterest 핀터레스트 (https://www.pinterest.co.kr/) 에서 웹 반응형 디자인 10개를 고르고 그중 1개를 만들기
 
 목차
 -------------
